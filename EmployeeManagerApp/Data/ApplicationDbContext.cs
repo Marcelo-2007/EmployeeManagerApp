@@ -10,5 +10,8 @@ namespace EmployeeManagerApp.Data
         }
 
         public DbSet<Employee> Employees { get; set; }
+
+        // New DbSet for Equipment
+        public DbSet<Equipment> Equipment { get; set; } = default!;
     }
 }
